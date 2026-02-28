@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بن الحباك | قهوة بطعم الأصالة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family:'Cairo',sans-serif;
+    direction:rtl;
+    background:#f8f6f3;
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+/* ===== Header ===== */
+header{
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+header h1{
+    color:#fff;
+    font-weight:800;
+}
+header nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+}
+header nav a:hover{
+    color:#c7a17a;
+}
+
+/* ===== Hero ===== */
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    padding:20px;
+}
+.hero div{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:15px;
+}
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+.hero p{
+    font-size:18px;
+}
+
+/* ===== Sections ===== */
+section{
+    padding:80px 40px;
+    text-align:center;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+.gallery img{
+    width:300px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.contact{
+    background:#3b2a1e;
+    color:white;
+}
+.contact button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#c7a17a;
+    font-weight:bold;
+    cursor:pointer;
+}
+.contact button:hover{
+    background:#fff;
+    color:#3b2a1e;
+}
+
+footer{
+    background:#2a1d14;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>☕ بن الحباك</h1>
+    <nav>
+        <a href="#about">عنّا</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#contact">تواصل</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>قهوة بطعم الأصالة</h2>
+        <p>نقدم أفضل أنواع البن الطازج المحمص بعناية ليمنحك تجربة لا تُنسى</p>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>من نحن</h2>
+    <p>
+        بن الحباك علامة مصرية متخصصة في تقديم أجود أنواع البن الطازج.
+        نختار حبوب القهوة بعناية من أفضل المصادر،
+        ونحمصها بأحدث الأساليب لنضمن لك مذاقًا غنيًا ورائحة فريدة.
+        الجودة والثقة هما أساس نجاحنا.
+    </p>
+</section>
+
+<section id="gallery">
+    <h2>معرض القهوة</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>تواصل معنا</h2>
+    <p>للاستفسار أو التعاون التجاري</p>
+    <button onclick="window.location.href='https://wa.me/201221227665'">
+        راسلنا على واتساب
+    </button>
+</section>
+
+<footer>
+    © 2026 جميع الحقوق محفوظة - بن الحباك
+</footer>
+
+</body>
+</html>
